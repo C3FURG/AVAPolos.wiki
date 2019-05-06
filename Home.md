@@ -5,4 +5,4 @@ Para obter instruções de instalação acesse o [Procedimento de Instalação/D
 
 ## Guia de Uso 
 
-Para visualizar o Guia de Uso acesse o [Guia de Utilização da Ferramenta](https://github.com/AVAPolos/AVAPolos-CAPES-FURG-C3/wiki/Utiliza%C3%A7%C3%A3o-da-Ferramenta). 
+Para visualizar o Guia de Uso acesse o [Guia de Utilização da Ferramenta](https://github.com/C3FURG/AVAPolos/wiki/Utiliza%C3%A7%C3%A3o-da-Ferramenta). 
