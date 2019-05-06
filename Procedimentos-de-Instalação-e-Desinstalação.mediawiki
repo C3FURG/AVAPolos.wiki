@@ -17,7 +17,7 @@ O procedimento de clonagem é semelhante ao procedimento de instalação. A dife
 
 Para realizar o procedimento, acesse os aplicativos do sistema, conforme a Figura 1.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura11.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura11.png]]
 
 Em seguida, pesquise por AVA-Polos e selecione a aplicação. Uma tela semelhante a Figura 2 será mostrada.
 
