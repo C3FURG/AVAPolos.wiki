@@ -21,11 +21,11 @@ Para realizar o procedimento, acesse os aplicativos do sistema, conforme a Figur
 
 Em seguida, pesquise por AVA-Polos e selecione a aplicação. Uma tela semelhante a Figura 2 será mostrada.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura222.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura222.png]]
 
 Basta selecionar "Exportar Instalador + Dados" e clicar em executar, conforme destacado na Figura 3.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura333.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura333.png]]
 
 Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz). Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem   
 
@@ -46,17 +46,17 @@ Esta seção contém os procedimentos necessários para desinstalação da solu�
 
 Acesse os aplicativos do sistema conforme a Figura 5.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura11.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura11.png]]
 
 Digite AVA-Polos e selecione a aplicação.
 
 Selecione a opção "Desinstalar o AVAPolos existente", conforme a Figura 6.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura7.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura7.png]]
 
 Ao clicar em executar um terminal será aberto. Insira a senha de administrador conforme mostrado na Figura 7.
 
-[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura8.png]]
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura8.png]]
 
 Aguarde alguns minutos, e a desinstalação será concluída.
 
