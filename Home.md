@@ -1,7 +1,7 @@
 
  ## Guia de Instalação/Desinstalação
 
-Para obter instruções de instalação acesse o [Guia de Instalação/Desinstalação](https://github.com/AVAPolos/AVAPolos-CAPES-FURG-C3/wiki/Procedimentos-de-Instala%C3%A7%C3%A3o-e-Desinstala%C3%A7%C3%A3o). 
+Para obter instruções de instalação acesse o [Procedimento de Instalação/Desinstalação](https://github.com/C3FURG/AVAPolos/wiki/Procedimentos-de-Instala%C3%A7%C3%A3o-e-Desinstala%C3%A7%C3%A3o). 
 
 ## Guia de Uso 
 
