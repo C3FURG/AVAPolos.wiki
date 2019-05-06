@@ -1,0 +1,64 @@
+=== Instalar AVAPolos na IES ===
+
+Esta seção contém os procedimentos necessários para realizar a instalação do AVAPolos. Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
+Primeiro realize o download do [http://avapolos.c3.furg.br/instaladoravapolos instalador] . Em seguida acesse o diretório onde o arquivo de download foi armazenado. Abra um terminal (Ctrl+Alt+t) e execute o comando:
+
+ sudo ./instaladoravapolos
+
+Ao finalizar, acesse no navegador o endereço:
+
+ http://avapolos/
+
+É fortemente recomendável que a senha de administrador seja alterada. A partir da instalação é possível executar procedimentos administrativos do moodle, como por exemplo, incluir cursos e cadastrar usuários. 
+
+=== Realizando uma clonagem do AVAPolos na IES ===
+
+O procedimento de clonagem é semelhante ao procedimento de instalação. A diferença entre estes procedimentos é que uma instalação configura e adiciona os serviços do AVAPolos, enquanto uma clonagem realiza o processo de instalação com o adicional de mover toda a personalização realizada no moodle (cursos e usuários, por exemplo).
+
+Para realizar o procedimento, acesse os aplicativos do sistema, conforme a Figura 1.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura11.png]]
+
+Em seguida, pesquise por AVA-Polos e selecione a aplicação. Uma tela semelhante a Figura 2 será mostrada.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura222.png]]
+
+Basta selecionar "Exportar Instalador + Dados" e clicar em executar, conforme destacado na Figura 3.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura333.png]]
+
+Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz). Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem   
+
+=== Instalando a clonagem no POLO ===
+
+Esta seção contém os procedimentos necessários para realizar o procedimento de instalação de uma clonagem do AVAPolos.  Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
+
+Acesse o diretório / mídia removível onde encontra-se o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz) e execute o comando.
+
+ sudo tar xfz AVAPolos_instalador_POLO.tar.gz && sudo ./avapolos && exit
+
+A tela da Figura 4 será mostrada, então selecione a opção Instalar AVA-Polos.
+
+
+=== Desinstalar o AVAPolos ===
+
+Esta seção contém os procedimentos necessários para desinstalação da solução AVAPolos. 
+
+Acesse os aplicativos do sistema conforme a Figura 5.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura11.png]]
+
+Digite AVA-Polos e selecione a aplicação.
+
+Selecione a opção "Desinstalar o AVAPolos existente", conforme a Figura 6.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura7.png]]
+
+Ao clicar em executar um terminal será aberto. Insira a senha de administrador conforme mostrado na Figura 7.
+
+[[https://github.com/AVAPolos/AVAPolos/blob/master/img/figura8.png]]
+
+Aguarde alguns minutos, e a desinstalação será concluída.
+
+
+
