@@ -23,20 +23,24 @@ Em seguida selecione AVAPolos Sincronização, destacado na figura abaixo.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc2.png]]
 
-Selecione a opção "offline" e clique em salvar mudanças.
+Selecione a opção " exportar offline" e clique em salvar mudanças.
 
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc3.png]]
 
-Aguarde o processo de exportação terminar, e clique para baixar o arquivo.
+Aguarde o processo de exportação terminar. 
 
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc4.png]]
 
-Ao finalizar o download clique em voltar a página inicial.
+Ao finalizar, clique em baixar arquivo.
 
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc5.png]]
+
+Após realizar o download do arquivo de exportação clique em "voltar para a página inicial"
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc6.png]]
 
 === Realizando uma importação ===
 
