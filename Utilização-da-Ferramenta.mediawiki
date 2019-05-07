@@ -81,3 +81,10 @@ Clique em salvar mudanças.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/imp4.png]]
  
+Aguarde o processo de importação finalizar.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp5.png]]
+
+Ao finalizar, clique na área destacada na figura.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp6.png]]
