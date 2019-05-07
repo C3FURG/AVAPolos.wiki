@@ -80,7 +80,7 @@ Ao selecionar o arquivo clique em enviar este arquivo.
 Clique em salvar mudanças.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/imp4.png]]
- 
+
 Aguarde o processo de importação finalizar.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/imp5.png]]
