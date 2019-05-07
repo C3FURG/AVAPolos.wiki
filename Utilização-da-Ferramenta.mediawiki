@@ -1,15 +1,20 @@
 === Acesso ao Moodle ===
 
 
-Acesse o [http://avapolos AVAPolos] através do navegador.
+Acesse o [http://avapolos AVAPolos] através do navegador. E acesse o menu principal, destacado na figura.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/acs1.png]]
 
 Em seguida selecione a plataforma moodle, conforme mostrado na figura abaixo.
 
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/acs2.png]]
 
 Para acessar o moodle como administrador utilize o login e senha fornecidos abaixo:
 
     ID: admin
     senha: Admin@123
+
+É altamente recomendado que a senha de acesso de administrador seja alterada imediatamente.
 
 === Realizando uma exportação ===
 Nesta seção apresentamos o procedimento de exportação de dados do moodle AVAPolos. O procedimento é idêntico tanto no POLO quanto na IES.
