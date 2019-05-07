@@ -38,9 +38,10 @@ Ao finalizar, clique em baixar arquivo.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc5.png]]
 
-Após realizar o download do arquivo de exportação clique em "voltar para a página inicial"
+Após realizar o download do arquivo de exportação clique em "voltar para a página inicial" e o procedimento de exportação terá sido realizado com sucesso. 
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc6.png]]
+
 
 === Realizando uma importação ===
 
@@ -48,9 +49,30 @@ Nesta seção apresentamos o procedimento de importação de dados do moodle AVA
 
 Para realizar a importação de dados do moodle, acesse o menu Administração, conforme a figura.
 
-
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc1.png]]
 
 
 Em seguida selecione AVAPolos sincronização.
 
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/sinc2.png]]
 
+Na área de importação (destacada na figura abaixo) clique em "Escolha um arquivo".
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp1.png]]
+
+Em seguida, no seletor de arquivos clique em "enviar um arquivo" e depois em browse.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp2.png]]
+
+Navegue até o diretório onde o arquivo de importação (dados exportados do POLO ou da IES) encontra-se.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp3pt1.png]]
+
+Ao selecionar o arquivo clique em enviar este arquivo.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp3.png]]
+
+Clique em salvar mudanças.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/imp4.png]]
+ 
