@@ -36,9 +36,9 @@ Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonage
 
 Esta seção contém os procedimentos necessários para realizar o procedimento de instalação de uma clonagem do AVAPolos.  Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
 
-Acesse o diretório / mídia removível onde encontra-se o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz) e execute o comando.
-
- sudo tar xfz AVAPolos_instalador_POLO.tar.gz && sudo ./avapolos && exit
+Acesse o diretório/mídia removível onde encontra-se o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz) e execute o comando.
+ sudo chmod 744 AVAPolos_instalador_POLO
+ sudo bash ./AVAPolos_instalador_POLO
 
 A tela da Figura 4 será mostrada, então selecione a opção Instalar AVA-Polos.
 
