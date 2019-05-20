@@ -1,7 +1,7 @@
 === Acesso ao Moodle ===
 
 
-Após a instalação, acesse a solução AVAPolos através do navegador pelo endereço [[http://menu.avapolos]]. E acesse o menu principal, destacado na figura.
+Após a instalação, acesse a solução AVAPolos através do navegador pelo endereço "http://menu.avapolos". E acesse o menu principal, destacado na figura.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/acs1.png]]
 
