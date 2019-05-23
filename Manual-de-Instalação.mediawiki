@@ -13,7 +13,15 @@ Execute os comandos abaixo para dar início ao processo de instalação (pode se
 
 Ao finalizar, acesse no navegador o endereço:
 
- http://avapolos/
+ http://menu.avapolos/
+
+Acesse o moodle através do menu
+--------- IMAGEM DO MENU ---------------
+
+A senha e login padrão de acesso como administrador são:
+
+ admin
+ Admin@123
 
 É fortemente recomendável que a senha de administrador seja alterada. A partir da instalação é possível executar procedimentos administrativos do moodle, como por exemplo, incluir cursos e cadastrar usuários. 
 
