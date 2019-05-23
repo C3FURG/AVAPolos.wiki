@@ -11,7 +11,19 @@ Execute os comandos abaixo para dar início ao processo de instalação (pode se
  sudo chmod 744 instaladoravapolos
  sudo bash ./instaladoravapolos
 
+Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "s" para prosseguir e "n" para cancelar a instalação.
 
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install1.png]]
+
+Após alguns instantes, o instalador dará início as configurações de rede.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install2.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install3.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install4.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install5.png]]
 
 Ao finalizar, acesse no navegador o endereço:
 
