@@ -29,8 +29,13 @@ Ao finalizar, acesse no navegador o endereço:
 
  http://menu.avapolos/
 
-Acesse o moodle através do menu
---------- IMAGEM DO MENU ---------------
+Acesse o moodle através do menu circulado na imagem.
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/acs1.png]]
+
+Em seguida selecione a ferramenta moodle 
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/acs2.png]]
 
 A senha e login padrão de acesso como administrador são:
 
