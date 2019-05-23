@@ -25,7 +25,7 @@ A senha e login padrão de acesso como administrador são:
 
 É fortemente recomendável que a senha de administrador seja alterada. A partir da instalação é possível executar procedimentos administrativos do moodle, como por exemplo, incluir cursos e cadastrar usuários. 
 
-Para obter instruções de utilização da ferramenta acesse [https://github.com/C3FURG/AVAPolos/wiki/Utiliza%C3%A7%C3%A3o-da-Ferramenta o guia de utilização ] da ferramenta. 
+Para obter instruções de utilização da ferramenta acesse [https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o o manual de utilização ] da ferramenta AVAPolos. 
 === Realizando uma clonagem do AVAPolos na IES ===
 
 O procedimento de clonagem é semelhante ao procedimento de instalação. A diferença entre estes procedimentos é que uma instalação configura e adiciona os serviços do AVAPolos, enquanto uma clonagem realiza o processo de instalação com o adicional de mover toda a personalização realizada no moodle (cursos e usuários, por exemplo).
