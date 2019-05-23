@@ -1,13 +1,10 @@
 === Instalar AVAPolos na Instituição que oferece os cursos (IES) ===
 
 Esta seção contém os procedimentos necessários para realizar a instalação do AVAPolos. Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
-Caso ainda não possua o arquivo de instalação, realize o download do instalador através do  [http://avapolos.c3.furg.br/instaladoravapolos link]. Ou pelo comando no terminal
- 
- wget avapolos.c3.furg.br -O instaladoravapolos 
-
-Em seguida navegue até o diretório onde o arquivo de download foi armazenado.
+Caso ainda não possua o arquivo de instalação, realize o download do instalador através do  [http://avapolos.c3.furg.br/instaladoravapolos link]. Ou pelos comandos no terminal,
 
  cd /home/$USER/Downloads
+ wget avapolos.c3.furg.br -O instaladoravapolos 
 
 Execute os comandos abaixo para dar início ao processo de instalação (pode ser necessário a senha de administrador).
 
