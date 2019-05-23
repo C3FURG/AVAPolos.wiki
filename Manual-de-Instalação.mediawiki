@@ -61,7 +61,11 @@ Basta selecionar "Exportar Instalador + Dados" e clicar em executar, conforme de
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/figura333.png]]
 
-Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz). Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem   
+Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonagem (destacado na imagem abaixo). 
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/installpolo.png]]
+
+Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem   
 
 
 
