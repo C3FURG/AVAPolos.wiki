@@ -45,6 +45,7 @@ A senha e login padrão de acesso como administrador são:
 É fortemente recomendável que a senha de administrador seja alterada. A partir da instalação é possível executar procedimentos administrativos do moodle, como por exemplo, incluir cursos e cadastrar usuários. 
 
 Para obter instruções de utilização da ferramenta acesse [https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o o manual de utilização ] da ferramenta AVAPolos. 
+
 === Realizando uma clonagem do AVAPolos na IES ===
 
 O procedimento de clonagem é semelhante ao procedimento de instalação. A diferença entre estes procedimentos é que uma instalação configura e adiciona os serviços do AVAPolos, enquanto uma clonagem realiza o processo de instalação com o adicional de mover toda a personalização realizada no moodle (cursos e usuários, por exemplo).
@@ -73,12 +74,22 @@ Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem
 
 Esta seção contém os procedimentos necessários para realizar o procedimento de instalação de uma clonagem do AVAPolos.  Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
 
-Acesse o diretório/mídia removível onde encontra-se o arquivo de clonagem (AVAPolos_instalador_POLO.tar.gz) e execute o comando.
+Acesse o diretório/mídia removível onde encontra-se o arquivo de clonagem (AVAPolos_instalador_POLO) e execute os comandos (pode ser necessário inserir a senha de administrador).
+ 
  sudo chmod 744 AVAPolos_instalador_POLO
  sudo bash ./AVAPolos_instalador_POLO
 
-A tela da Figura 4 será mostrada, então selecione a opção Instalar AVA-Polos.
+Após alguns instantes, o instalador dará início as configurações de rede.
 
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install2.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install3.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install4.png]]
+
+[[https://github.com/C3FURG/AVAPolos/blob/master/img/install5.png]]
+
+Após instalação no polo estará concluída.
 
 === Desinstalar AVAPolos ===
 
