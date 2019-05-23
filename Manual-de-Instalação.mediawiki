@@ -11,6 +11,8 @@ Execute os comandos abaixo para dar início ao processo de instalação (pode se
  sudo chmod 744 instaladoravapolos
  sudo bash ./instaladoravapolos
 
+
+
 Ao finalizar, acesse no navegador o endereço:
 
  http://menu.avapolos/
