@@ -4,7 +4,7 @@ Esta seção contém os procedimentos necessários para realizar a instalação 
 Caso ainda não possua o arquivo de instalação, realize o download do instalador através do  [http://avapolos.c3.furg.br/instaladoravapolos link]. 
 
 Em seguida navegue até o diretório onde o arquivo de download foi armazenado.
- cd /home/avapolos/Downloads
+ cd /home/$USER/Downloads
 
 Execute os comandos abaixo para dar início ao processo de instalação (pode ser necessário a senha de administrador).
  sudo chmod 744 instaladoravapolos
