@@ -3,7 +3,7 @@ AVAPolos é uma solução tecnológica que possibilitará acesso aos Ambientes V
 
 ## Download da solução AVAPolos
 
-O arquivo de instalação pode ser obtido através do [link](), ou através do terminal,
+O arquivo de instalação pode ser obtido através do [link](http://avapolos.c3.furg.br), ou através do terminal,
 
     wget http://avapolos.c3.furg.br -O instaladoravapolos
 
