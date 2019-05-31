@@ -91,7 +91,7 @@ Após alguns instantes, o instalador dará início as configurações de rede.
 
 Após instalação no polo estará concluída.
 
-== Desinstalar AVAPolos ==
+=== Desinstalar AVAPolos ===
 
 Esta seção contém os procedimentos necessários para desinstalação da solução AVAPolos. 
 
