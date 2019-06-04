@@ -27,26 +27,26 @@ Para realizar a exportação de dados do moodle, acesse o menu Administração, 
 Em seguida selecione AVAPolos Sincronização, destacado na figura abaixo.
 
 
-![sinc](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/0e9e20aa98f92a40ff9bdf7a4ddad9a9/sinc17.png)
+![sinc](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/1a66c02cd0aa9dd396b274301a22f36f/sinc.png)
 
 
 Selecione a opção "  Gerar e Baixar Arquivo (Offline)" e clique em salvar mudanças.
 
-![sinc17](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/d09db122a82ddaa606a213ee127d711c/sinc2.png)
+![sinc17](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/0e9e20aa98f92a40ff9bdf7a4ddad9a9/sinc17.png)
 
 
 Aguarde o processo de exportação terminar. 
 
-![sinc2](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/03cd04c58983a221c9775a5729f892a8/sinc4.png)
+![sinc2](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/d09db122a82ddaa606a213ee127d711c/sinc2.png)
 
 Ao finalizar, clique em baixar arquivo.
 
-![sinc4](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4df5301defcfa18e99741da3a603bfd5/sin20.png)
+![sinc4](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/03cd04c58983a221c9775a5729f892a8/sinc4.png)
 
 
 Após realizar o download do arquivo de exportação clique em "voltar para a página inicial" e o procedimento de exportação terá sido realizado com sucesso. 
 
-![sin20](uploads/4df5301defcfa18e99741da3a603bfd5/sin20.png)
+![sin20](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4df5301defcfa18e99741da3a603bfd5/sin20.png)
 
 
 ## Realizando uma importação 
