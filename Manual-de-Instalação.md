@@ -38,7 +38,7 @@ A senha e login padrão de acesso como administrador são:
 
 É fortemente recomendável que a senha de administrador seja alterada. A partir da instalação é possível executar procedimentos administrativos do moodle, como por exemplo, incluir cursos e cadastrar usuários. 
 
-Para obter instruções de utilização da ferramenta acesse [https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o o manual de utilização ] da ferramenta AVAPolos. 
+Para obter instruções de utilização da ferramenta acesse o [manual de utilização](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o) da ferramenta AVAPolos. 
 
 ## Realizando uma clonagem do AVAPolos na IES 
 
