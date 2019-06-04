@@ -11,7 +11,7 @@ Memória RAM: 8GB (16GB recomendável para o uso do moodle mobile)
  
 ## Download da solução AVAPolos
 
-O arquivo de instalação pode ser obtido através do [link](http://avapolos.c3.furg.br), ou através do terminal,
+O arquivo de instalação pode ser obtido através da [página da solução](http://avapolos.c3.furg.br), ou através do terminal,
 
     wget http://avapolos.c3.furg.br -O avapolos.sh
 
