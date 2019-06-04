@@ -1,11 +1,17 @@
 # AVAPolos
 AVAPolos é uma solução tecnológica que possibilitará acesso aos Ambientes Virtuais de Aprendizagem dos cursos do Sistema Universidade Aberta do Brasil (UAB), bem como a Repositórios de Objetos de aprendizagem, a polos de apoio presencial do Sistema UAB que tenham difículdade de conectividade com a Internet.
 
+## Requisitos Mínimos
+
+Sistema Operacional: Ubuntu 18.04
+Processador Intel core i5 ou equivalente (Recomendável Intel core i7)
+Memória RAM: 8GB (16GB recomendável para o uso do moodle mobile)
+ 
 ## Download da solução AVAPolos
 
 O arquivo de instalação pode ser obtido através do [link](http://avapolos.c3.furg.br), ou através do terminal,
 
-    wget http://avapolos.c3.furg.br -O instaladoravapolos
+    wget http://avapolos.c3.furg.br -O avapolos.sh
 
  ## Manual de Instalação da solução AVAPolos
 
