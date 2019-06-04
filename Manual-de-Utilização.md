@@ -55,38 +55,38 @@ Nesta seção apresentamos o procedimento de importação de dados do moodle AVA
 
 Para realizar a importação de dados do moodle, acesse o menu Administração, conforme a figura.
 
-![sinc](uploads/1a66c02cd0aa9dd396b274301a22f36f/sinc.png)
+![sinc](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/1a66c02cd0aa9dd396b274301a22f36f/sinc.png)
 
 
 
 Em seguida selecione AVAPolos sincronização.
 
-![sinc0](uploads/193e2b931269879a487a5d9ee14a3bb7/sinc0.png)
+![sinc0](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/193e2b931269879a487a5d9ee14a3bb7/sinc0.png)
 
 Na área de importação (destacada na figura abaixo) clique em "Escolha um arquivo".
 
-![imp1](uploads/e8e0822b7d83f3f4b9f5dea5bfd04c87/imp1.png)
+![imp1](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/e8e0822b7d83f3f4b9f5dea5bfd04c87/imp1.png)
 
 Em seguida, no seletor de arquivos clique em browse.
 
-![imp2](uploads/9245388b02f272eee8a3328eacbfb75e/imp2.png)
+![imp2](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/9245388b02f272eee8a3328eacbfb75e/imp2.png)
 
 Navegue até o diretório onde o arquivo de importação (dados exportados do POLO ou da IES) encontra-se.
 
-![up](uploads/85135291cf0bf594f62af91aa6b1220b/up.png)
+![up](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/85135291cf0bf594f62af91aa6b1220b/up.png)
 
 Ao selecionar o arquivo clique em "Enviar este arquivo".
 
-![sinc25](uploads/21f3121e25a144ae2bccfe986de7ab3a/sinc25.png)
+![sinc25](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/21f3121e25a144ae2bccfe986de7ab3a/sinc25.png)
 
 Clique em "importar".
 
-![imp17](uploads/05f827ff9abe8b7d8580e7e0c004ae9a/imp17.png)
+![imp17](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/05f827ff9abe8b7d8580e7e0c004ae9a/imp17.png)
 
 Aguarde o processo de importação finalizar.
 
-![imp5](uploads/2ca68f14e84842f4feba64bcde1819e1/imp5.png)
+![imp5](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/2ca68f14e84842f4feba64bcde1819e1/imp5.png)
 
 Ao finalizar, clique na área destacada na figura.
 
-![imp6](uploads/56ee3e2cea84de8c0760d2d7e33b784d/imp6.png)
+![imp6](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/56ee3e2cea84de8c0760d2d7e33b784d/imp6.png)
