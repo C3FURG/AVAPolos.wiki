@@ -14,7 +14,7 @@ sudo bash ./avapolos.sh
 
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação.
 
-![installl](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
+![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
 
 Ao finalizar, acesse no navegador o endereço:
 ```
