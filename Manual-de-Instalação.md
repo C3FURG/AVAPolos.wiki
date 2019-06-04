@@ -14,8 +14,8 @@ sudo bash ./avapolos.sh
 
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação.
 
+![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
 
-[[https://github.com/C3FURG/AVAPolos/blob/master/img/install1.png]]
 
 Após alguns instantes, o instalador dará início as configurações de rede.
 
