@@ -93,18 +93,17 @@ Esta seção contém os procedimentos necessários para desinstalação da solu�
 
 Acesse os aplicativos do sistema conforme a figura.
 
-
-[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura11.png]]
+![figura11](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/aa763fc33d9ae52349ffe7dca045188c/figura11.png)
 
 Digite AVA-Polos e selecione a aplicação.
 
-Selecione a opção "Desinstalar o AVAPolos existente", conforme a Figura 6.
+Selecione a opção "Desinstalar o AVAPolos existente", conforme a figura .
 
-[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura7.png]]
+![figura7](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/c4bd26c1a5fb1d01f89906794d12920b/figura7.png)
 
 Ao clicar em executar um terminal será aberto. Insira a senha de administrador conforme mostrado na Figura 7.
 
-[[https://github.com/C3FURG/AVAPolos/blob/master/img/figura8.png]]
+![figura8](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/2f6430d7630b79f46f3096919d468406/figura8.png)
 
 Aguarde alguns minutos, e a desinstalação será concluída.
 
