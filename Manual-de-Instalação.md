@@ -1,17 +1,19 @@
-=== Instalar AVAPolos na Instituição que oferece os cursos (IES) ===
+### Instalar AVAPolos na Instituição que oferece os cursos (IES) 
 
-Esta seção contém os procedimentos necessários para realizar a instalação do AVAPolos. Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos.
-Caso ainda não possua o arquivo de instalação, realize o download do instalador através do  [http://avapolos.c3.furg.br/instaladoravapolos link]. Ou pelos comandos no terminal,
+Esta seção contém os procedimentos necessários para realizar a instalação da solução AVAPolos. Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos. Se você seja desenvolvedor acesse a página de [customização da instalação](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/Customizando-a-Instala%C3%A7%C3%A3o)
+Caso ainda não possua o arquivo de instalação, realize o download do instalador através do site http://avapolos.c3.furg.br/. Ou pelo comando em um terminal Linux,
+```
+ wget avapolos.c3.furg.br -O avapolos.sh
+```
 
- cd /home/$USER/Downloads
- wget avapolos.c3.furg.br -O instaladoravapolos 
+Execute os comandos abaixo para dar início ao processo de instalação (é necessáro ter privilégios de administrador do sistema Linux).
+```
+sudo chmod 744 avapolos.sh
+sudo bash ./avapolos.sh
+```
 
-Execute os comandos abaixo para dar início ao processo de instalação (pode ser necessário a senha de administrador).
+Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação.
 
- sudo chmod 744 instaladoravapolos
- sudo bash ./instaladoravapolos
-
-Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "s" para prosseguir e "n" para cancelar a instalação.
 
 [[https://github.com/C3FURG/AVAPolos/blob/master/img/install1.png]]
 
