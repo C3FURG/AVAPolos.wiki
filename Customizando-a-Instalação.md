@@ -8,12 +8,12 @@ git clone https://gitlab.c3.furg.br/c3furg/avapolos-source.git
 
 Ao finalizar será criada uma pasta chamada "avapolos-source"
 
-------------PRECISO DE INFORMAÇÕES SOBRE O QUE DEVE SER CUSTOMIZADO/ONDE/COMO OU SE NÃO É NECESSÁRIO ENTRAR NESSES DETALHES AKI NO GITLAB---------------
-
 Para criar um instalador customizado basta executar o seguinte comando dentro da pasta "avapolos-source/build/"
 
 ```
 sudo bash ./createinstalador.sh
 ```
 
-Ao finalizar o arquivo de instalação será mostrado em uma nova janela
+Ao finalizar o arquivo de instalação (AVAPolos_instalador_prototipo_IES) será criado dentro do diretório avapolos-source/build
+
+Para prosseguir com a instalação consulte o [manual de instalação](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Instala%C3%A7%C3%A3o) da solução AVAPolos.
