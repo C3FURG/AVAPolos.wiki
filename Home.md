@@ -4,7 +4,9 @@ AVAPolos é uma solução tecnológica que possibilitará acesso aos Ambientes V
 ## Requisitos Mínimos
 
 Sistema Operacional: Ubuntu 18.04
+
 Processador Intel core i5 ou equivalente (Recomendável Intel core i7)
+
 Memória RAM: 8GB (16GB recomendável para o uso do moodle mobile)
  
 ## Download da solução AVAPolos
