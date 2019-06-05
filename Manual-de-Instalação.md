@@ -3,13 +3,13 @@
 Esta seção contém os procedimentos necessários para realizar a instalação da solução AVAPolos. Para evitar quaisquer transtornos futuros, siga atentamente os passos aqui descritos. Se você seja desenvolvedor acesse a página de [customização da instalação](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/Customizando-a-Instala%C3%A7%C3%A3o)
 Caso ainda não possua o arquivo de instalação, realize o download do instalador através do site http://avapolos.c3.furg.br/. Ou pelo comando em um terminal Linux,
 ```
- wget avapolos.c3.furg.br -O avapolos.sh
+ wget avapolos.c3.furg.br -O avapolos0.1beta.sh
 ```
 
 Execute os comandos abaixo para dar início ao processo de instalação (é necessáro ter privilégios de administrador do sistema Linux).
 ```
-sudo chmod 744 avapolos.sh
-sudo bash ./avapolos.sh
+sudo chmod 744 avapolos0.1beta.sh
+sudo bash ./avapolos0.1beta.sh
 ```
 
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação.
