@@ -21,7 +21,7 @@ Ao finalizar, acesse no navegador o endereço:
 ```
 No menu principal são mostrados os serviços presentes na solução AVAPolos. Por padrão estão presentes os serviços [eduCAPES](https://educapes.capes.gov.br/), [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki), [Moodle](https://docs.moodle.org/all/pt_br/P%C3%A1gina_principal) e [Downloads]() da ferramenta moodle disponíveis para diferentes sistemas operacionais. 
 
-Para acessar o moodle através do menu circulado na imagem.
+Acesse o moodle através do menu circulado na imagem.
 
 
 ![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/028b890587ac12e3a3be290eafa66772/acs1.png)
