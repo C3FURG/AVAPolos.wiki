@@ -73,8 +73,7 @@ Esta seção contém os procedimentos necessários para realizar o procedimento 
 
 Acesse o diretório/mídia removível onde encontra-se o arquivo de clonagem (instaladoravapolosPOLO) e execute os comandos (pode ser necessário inserir a senha de administrador).
  ```
- sudo chmod 744 instaladoravapolosPOLO
- sudo bash ./instaladoravapolosPOLO
+ sudo bash instaladoravapolosPOLO
 ```
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação. 
 
