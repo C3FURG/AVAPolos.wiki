@@ -8,7 +8,6 @@ Caso ainda não possua o arquivo de instalação, realize o download do instalad
 
 Execute os comandos abaixo para dar início ao processo de instalação (é necessáro ter privilégios de administrador do sistema Linux).
 ```
-sudo chmod 744 avapolos0.1beta.sh
 sudo bash ./avapolos0.1beta.sh
 ```
 
