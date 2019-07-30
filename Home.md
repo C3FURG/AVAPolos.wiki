@@ -10,16 +10,17 @@ Processador Intel core i5 ou equivalente (Recomendável Intel core i7)
 
 Memória RAM: 8GB (16GB recomendável para o uso do moodle mobile)
  
-## Download da solução AVAPolos
+## AVAPolos solution download
+    
+The installation file can be found on AVAPolos [web page](http://avapolos.c3.furg.br:81/?lang=en), or executing the following on Linux terminal    
 
-O arquivo de instalação pode ser obtido através da [página da solução](http://avapolos.c3.furg.br), ou através do terminal,
+    wget avapolos.c3.furg.br -O avapolos0.1beta.sh
+    
+## How to install AVAPolos solution
 
-    wget http://avapolos.c3.furg.br -O avapolos0.1beta.sh
+To install AVAPolos solution, follow the [Installation Manual](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Instala%C3%A7%C3%A3o). 
 
- ## Manual de Instalação da solução AVAPolos
+## AVAPolos solution user Manual
 
-Para obter instruções de instalação acesse o [Manual de Instalação](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Instala%C3%A7%C3%A3o). 
+To learn the basic usage of AVAPolos follow the [User Manual](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o). 
 
-## Manual de Utilização  da solução AVAPolos
-
-Para obter instruções sobre a utilização da ferramenta acesse o [Manual de Utilização da Ferramenta](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o). 
