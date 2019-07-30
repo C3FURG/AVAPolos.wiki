@@ -1,4 +1,4 @@
-## Acesso ao Moodle 
+## Accessing Moodle 
 
 After installing, access the AVAPolos solution address through web browser http://menu.avapolos. Select the main menu, as shown of the figure.
 
