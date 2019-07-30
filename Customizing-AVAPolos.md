@@ -1,4 +1,4 @@
-## Adquirindo os arquivos fonte
+## Download the source files
 
 To acquire the developers version, open a terminal(Ctrl+alt+t) and run the following,
 
