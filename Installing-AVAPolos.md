@@ -4,7 +4,7 @@ This section describes the procedures for installing the AVAPolos solution. To p
 You can download the tool, through web page http://avapolos.c3.furg.br/, or running the terminal command, 
 ```
  wget avapolos.c3.furg.br -O avapolos0.1beta.sh
-
+```
 Run the following to star the install procedure (you'll need root access)
 
 ```
