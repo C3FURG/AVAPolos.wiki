@@ -18,9 +18,9 @@ The installation file can be found on AVAPolos [web page](http://avapolos.c3.fur
     
 ## How to install AVAPolos solution
 
-To install AVAPolos solution, follow the [Installation Manual](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Instala%C3%A7%C3%A3o). 
+To install AVAPolos solution, follow the [Installation Manual](https://github.com/C3FURG/AVAPolos/wiki/Installing-AVAPolos). 
 
 ## AVAPolos solution user Manual
 
-To learn the basic usage of AVAPolos follow the [User Manual](https://github.com/C3FURG/AVAPolos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o). 
+To learn the basic usage of AVAPolos follow the [User Manual](https://github.com/C3FURG/AVAPolos/wiki/User-Manual). 
 
