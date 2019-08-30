@@ -4,6 +4,7 @@
 Após a instalação, acesse a solução AVAPolos através do navegador pelo endereço http://menu.avapolos. Selecione o moodle no menu principal, destacado na figura.
 
 ![acs1](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/7ecc8554a35fe149967622f703008fd8/acs1.png)
+![acs1](https://drive.google.com/file/d/1EcWaN_j3YiOb7qypHj-AHHX1ksEFUD2M/view?usp=sharing)
 
 Em seguida selecione a plataforma moodle, conforme mostrado na figura abaixo.
 
