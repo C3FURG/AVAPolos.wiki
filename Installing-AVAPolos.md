@@ -13,7 +13,7 @@ sudo bash avapolos0.1beta.sh
 
 Next, the installer will ask to proceed. Type "sim" to porceed and "nao" to cancel the installation.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/installl.png)
 
 After finishing, access the address:
 ```
@@ -23,11 +23,11 @@ The main menu shows the current services of AVAPolos solution. The standard serv
 
 You can access moodle through the main menu, detached below.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/028b890587ac12e3a3be290eafa66772/acs1.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/2.png)
 
 Next select the moodle tool
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/d9cbfa78b0c7a040793d1602867962f1/acs2.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/3.png)
 
 The standard admin ID and password are:
 
@@ -45,23 +45,23 @@ This procedure is similar to installing. The main difference is, the installatio
 
 To clone AVAPolos, acess the system apps (figure),
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/aa763fc33d9ae52349ffe7dca045188c/figura11.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/4.png)
 
 Next, type "AVAPolos" and select the application. The screen will be shown.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/5bfaa8dace62871fe0437ac70a3dd597/figura222.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/5.png)
 
 Next, select "Exportar Instalador + Dados", then click "executar",
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4e1300a6ec5a3f7af5c28b5a34c6950a/figura333.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/6.png)
 
 A window will be prompted, requesting the admin's password.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/dc5c5741bc929958a6f4c607039bd4fa/admin.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/7.png)
 
 A file browser containing the cloning file will be shwon,
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4727f703b6746c74c2741d713a90c490/polo.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/8.png)
 
 This file should be moved to the environment where the cloning will be installed.
  
@@ -76,7 +76,7 @@ Access the directory/removable media where the cloning file (instaladoravapolosP
 ```
 Next the isntaller will ask to proceed. Type "sim" to proceed installing and "nao" to stop abort the installer.
 
-![installl](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/9.png)
 
 Next, you can access the AVAPolos solution through the web address,
 
@@ -91,17 +91,17 @@ This section describes the procedure to uninstall AVAPolos solution.
 Access the system apps,
 
 
-![figura11](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/aa763fc33d9ae52349ffe7dca045188c/figura11.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/10.png)
 
 Type AVAPolos, then select the app.
 
 Select "Desinstalar o AVAPolos existente".
 
-![figura7](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/c4bd26c1a5fb1d01f89906794d12920b/figura7.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/11.png)
 
 A terminal will be prompted, asking for admin's password.
 
-![figura8](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/2f6430d7630b79f46f3096919d468406/figura8.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/12.png)
 
 After a few minutes, AVAPolos will be completely removed from your system.
 Aguarde alguns minutos, e a desinstalação será concluída.
