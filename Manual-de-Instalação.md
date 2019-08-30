@@ -13,7 +13,7 @@ sudo bash avapolos0.1beta.sh
 
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/installl.png)
 
 Ao finalizar, acesse no navegador o endereço:
 ```
@@ -24,11 +24,11 @@ No menu principal são mostrados os serviços presentes na solução AVAPolos. P
 Acesse o moodle através do menu circulado na imagem.
 
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/028b890587ac12e3a3be290eafa66772/acs1.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/2.png)
 
 Em seguida selecione a ferramenta moodle 
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/d9cbfa78b0c7a040793d1602867962f1/acs2.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/3.png)
 
 A senha e login padrão de acesso como administrador são:
 
@@ -47,23 +47,23 @@ O procedimento de clonagem é semelhante ao procedimento de instalação. A dife
 
 Para realizar o procedimento, acesse os aplicativos do sistema, conforme a figura abaixo.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/aa763fc33d9ae52349ffe7dca045188c/figura11.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/4.png)
 
 Em seguida, pesquise por AVAPolos e selecione a aplicação. Uma tela semelhante a figura será mostrada.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/5bfaa8dace62871fe0437ac70a3dd597/figura222.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/5.png)
 
 Basta selecionar "Exportar Instalador + Dados" e clicar em executar, conforme destacado na figura.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4e1300a6ec5a3f7af5c28b5a34c6950a/figura333.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/6.png)
 
 Em seguida uma janela será aberta, nela é requisitada a senha de administrador.
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/dc5c5741bc929958a6f4c607039bd4fa/admin.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/7.png)
 
 Ao finalizar será aberto um navegador de arquivos exibindo o arquivo de clonagem (destacado na imagem abaixo). 
 
-![](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/4727f703b6746c74c2741d713a90c490/polo.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/8.png)
 
 Este arquivo deve ser levado até o ambiente onde deseja-se instalar a clonagem   
 
@@ -79,7 +79,7 @@ Acesse o diretório/mídia removível onde encontra-se o arquivo de clonagem (in
 ```
 Em seguida o instalador perguntará se deseja prosseguir com a instalação. Digite "sim" para prosseguir e "nao" para cancelar a instalação. 
 
-![installl](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/fd87fa55ee62af38b98e6296e56b0739/installl.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/9.png)
 
 Após o fim da instalação, a solução AVAPolos pode ser acessada através do endereço.
 
@@ -93,17 +93,17 @@ Esta seção contém os procedimentos necessários para desinstalação da solu�
 
 Acesse os aplicativos do sistema conforme a figura.
 
-![figura11](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/aa763fc33d9ae52349ffe7dca045188c/figura11.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/10.png)
 
 Digite AVA-Polos e selecione a aplicação.
 
 Selecione a opção "Desinstalar o AVAPolos existente", conforme a figura .
 
-![figura7](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/c4bd26c1a5fb1d01f89906794d12920b/figura7.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/11.png)
 
 Ao clicar em executar um terminal será aberto. Insira a senha de administrador conforme mostrado na Figura 7.
 
-![figura8](https://gitlab.c3.furg.br/c3furg/avapolos-source/wikis/uploads/2f6430d7630b79f46f3096919d468406/figura8.png)
+![](https://github.com/C3FURG/AVAPolos/blob/master/images/instalacao/12.png)
 
 Aguarde alguns minutos, e a desinstalação será concluída.
 
