@@ -23,4 +23,3 @@ To install AVAPolos solution, follow the [Installation Manual](https://github.co
 ## AVAPolos solution user Manual
 
 To learn the basic usage of AVAPolos follow the [User Manual](https://github.com/C3FURG/AVAPolos/wiki/User-Manual). 
-
